@@ -1,0 +1,74 @@
+configuration {
+    modi: "drun";
+    show-icons: true;
+    icon-theme: "Papirus-Dark";
+    display-drun: "Apps";
+    drun-display-format: "{name}";
+}
+@theme "/dev/null"
+
+* {
+    fondo: rgba(20, 22, 35, 92%);
+    acento: #7aa2f7;
+    texto: #e0e6f0;
+    tenue: #8a93b0;
+    background-color: transparent;
+    text-color: @texto;
+    font: "Noto Sans 12";
+}
+
+window {
+    width: 600px;
+    background-color: @fondo;
+    border: 2px solid;
+    border-color: @acento;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+inputbar {
+    children: [ prompt, entry ];
+    background-color: rgba(122, 162, 247, 15%);
+    border-radius: 10px;
+    padding: 10px 14px;
+    spacing: 10px;
+    margin: 0 0 15px 0;
+}
+
+prompt {
+    text-color: @acento;
+}
+
+entry {
+    placeholder: "Buscar...";
+    placeholder-color: @tenue;
+}
+
+listview {
+    columns: 4;
+    lines: 3;
+    spacing: 10px;
+    fixed-height: true;
+}
+
+element {
+    orientation: vertical;
+    padding: 12px;
+    border-radius: 12px;
+    spacing: 8px;
+}
+
+element selected {
+    background-color: @acento;
+    text-color: #14162a;
+}
+
+element-icon {
+    size: 48px;
+    horizontal-align: 0.5;
+}
+
+element-text {
+    horizontal-align: 0.5;
+    text-color: inherit;
+}
