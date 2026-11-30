@@ -8,10 +8,10 @@ configuration {
 @theme "/dev/null"
 
 * {
-    fondo: rgba(20, 22, 35, 92%);
-    acento: #7aa2f7;
-    texto: #e0e6f0;
-    tenue: #8a93b0;
+    fondo: rgba(17, 17, 17, 92%);
+    acento: #ffffff;
+    texto: #eeeeee;
+    tenue: #888888;
     background-color: transparent;
     text-color: @texto;
     font: "Noto Sans 12";
@@ -28,7 +28,7 @@ window {
 
 inputbar {
     children: [ prompt, entry ];
-    background-color: rgba(122, 162, 247, 15%);
+    background-color: rgba(255, 255, 255, 15%);
     border-radius: 10px;
     padding: 10px 14px;
     spacing: 10px;
@@ -60,7 +60,7 @@ element {
 
 element selected {
     background-color: @acento;
-    text-color: #14162a;
+    text-color: #111111;
 }
 
 element-icon {
