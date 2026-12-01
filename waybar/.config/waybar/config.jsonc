@@ -8,7 +8,7 @@
   "spacing": 0,
   "modules-left": ["custom/arch", "hyprland/workspaces", "mpris"],
   "modules-center": ["clock"],
-  "modules-right": ["tray", "cpu", "memory", "disk", "bluetooth", "custom/weather", "network", "pulseaudio", "custom/power"],
+  "modules-right": ["tray", "cpu", "memory", "disk", "battery", "bluetooth", "custom/weather", "network", "pulseaudio", "custom/power"],
   "custom/arch": { "format": "\uf303", "tooltip": false },
   "hyprland/workspaces": { "format": " " },
   "mpris": { "format": "● {artist} - {title}", "max-length": 40 },
@@ -21,5 +21,12 @@
   "custom/weather": { "exec": "curl -s 'wttr.in/?format=%t'", "interval": 1800 },
   "network": { "format-wifi": "\uf1eb", "format-disconnected": "!", "tooltip-format": "{essid} ({signalStrength}%)" },
   "pulseaudio": { "format": "{icon}", "format-muted": "\uf026", "format-icons": { "default": ["\uf026", "\uf027", "\uf028"] } },
+"battery": {
+  "bat": "BAT1",
+  "adapter": "AC",
+  "states": { "warning": 30, "critical": 15 },
+  "format": "BAT {capacity}%",
+  "format-charging": "CHG {capacity}%"
+},
   "custom/power": { "format": "\uf011", "tooltip": false }
 }
